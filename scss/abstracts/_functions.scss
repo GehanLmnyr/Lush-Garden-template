@@ -1,0 +1,59 @@
+// Convert PX To REM
+@use "sass:math";
+@use 'variables' as *;
+@function rem($px) {
+	@return #{math.div($px , 16)} + rem;
+}
+
+
+// Buttons & BG colors
+
+@each $key, $value in $btn-bg-colors {
+    .text-#{$key} {
+        color: $value !important;
+    }
+    .border-#{$key} {
+        border-color: $value !important;
+    }
+    .bg-#{$key} {
+        background-color: $value !important;
+    }
+    .btn-#{$key} {
+        background-color: $value;
+        border-color: $value;
+        box-shadow: 0 2px 6px 0 rgba($value,.25);
+        &:is(:hover, :focus, :active, :active:focus) {
+            background-color: darken($value, 5%);
+            border-color: darken($value, 5%);
+        }
+    }
+    .btn-outline-#{$key} {
+        border-color: $value;
+        color: $value;
+        box-shadow: 0 2px 6px 0 rgba($value,.25);
+        &:is(:hover, :focus, :active, :active:focus) {
+            background-color: darken($value, 5%);
+            border-color: darken($value, 5%);
+        }
+    }
+    .btn-link , .nav-link{
+        color: $primary-color;
+      text-decoration: none;
+      padding: 0!important;
+      height: fit-content!important;
+        &:is(:hover, :focus, :active, :active:focus) {
+          color: darken($primary-color, 5%);
+        }
+    }
+}
+
+
+
+
+// Animation Delay
+
+@for $i from 1 through 10 {
+    .delay-#{$i}{
+        animation-delay: #{math.div($i, 8)}s;
+    }
+}

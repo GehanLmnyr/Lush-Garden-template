@@ -1,0 +1,20 @@
+@use '../abstracts/index' as *;
+input.form-control{
+  background-color: $dark-bg-color;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid $white-color;
+  color: #fff;
+  height: rem(48);
+
+  &::placeholder {
+    color: $white-color;
+    opacity: .8;
+  }
+
+  &:focus {
+    background-color: $dark-bg-color;
+    box-shadow: 0 2px 10px rgba($primary-color ,.9);
+    border-color: $white-color;
+  }
+}

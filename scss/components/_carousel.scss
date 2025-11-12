@@ -1,0 +1,55 @@
+@use '../abstracts/index' as *;
+.carousel{
+  .carousel-inner{
+    .carousel-item{
+      height: 80dvh;
+      background: transparent;
+      .carousel-caption{
+        top: min(13rem ,40%);
+        color: $white-color;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: rem(36);
+        align-items: center;
+        z-index: 555;
+        padding-top: 0;
+        .actions-wrapper{
+          @include flexCenter;
+          gap: rem(13);
+        }
+      }
+      img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+    }
+  }
+  .carousel-indicators{
+      flex-direction: column;
+      margin: 0;
+      inset-inline-end: rem(45);
+      left: unset;
+      right: rem(45);
+      bottom: calc(50% - 50px);
+      gap: rem(16);
+      [data-bs-target]{
+        text-indent: unset;
+        background-color: transparent;
+        margin: 0;
+        box-sizing: border-box;
+        height: 100%;
+        border-bottom: 1px solid transparent;
+        border-top: none;
+        color: $white-color;
+        opacity: 1;
+        width: rem(19);
+      }
+      .active{
+         color: $primary-color;
+        border-color: $primary-color;
+      }
+  }
+}

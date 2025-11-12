@@ -1,0 +1,51 @@
+@use '../abstracts/index' as *;
+.btn{ font-size: $fs-main; padding: $padding;height: rem(48);}
+.btn-sm{ font-size: $fs-xs; padding: $padding-sm;height: rem(33);}
+.btn-lg{ font-size: $fs-sm; padding: $padding-lg;height: rem(41);}
+//
+///***** Btn Hover *****/
+//
+//.btn , .nav-tabs .nav-link, .page-link, .dropdown-item{
+//	overflow-y: clip;
+//	@-moz-document url-prefix(){ overflow: clip;}
+//    transform: perspective(1px) translateZ(0);
+//	&:before {
+//	  content: "";
+//	  position: absolute;
+//	  z-index: -1;
+//	  inset-block-start: 0;
+//	  inset-block-end: 0;
+//	  inset-inline-start: 0;
+//	  inset-inline-end: 0;
+//	  background: rgba(255,255,255,.2);
+//	  transform: scaleX(0);
+//	  transform-origin: right;
+//	  transition-property: transform;
+//	  transition-duration: 0.3s;
+//	  transition-timing-function: ease-out;
+//	}
+//	&:hover:before, &:focus:before, &:active:before {
+//	  transform-origin: left;
+//	  transform: scaleX(1);
+//	}
+//}
+
+.btn{
+  @include flexCenter;
+  gap:rem(9);
+  border-radius: $radius-sm;
+  text-wrap: nowrap;
+}
+.btn-outline-light{
+  --bs-btn-color:white;
+  --bs-btn-border-color:white;
+  --bs-btn-hover-bg:white;
+  --bs-btn-hover-border-color:white;
+  --bs-btn-active-bg:white;
+  --bs-btn-active-border-color:white;
+  --bs-btn-disabled-border-color:white;
+  --bs-btn-hover-color:var(--primary-color);
+  --bs-btn-active-color:var(--primary-color);
+  font-size: $fs-sm; padding: $padding-lg-y rem(35);
+  height: rem(41);
+}

@@ -1,0 +1,98 @@
+@font-face {
+  font-family: 'icomoon';
+  src: url('../font/icomoon.eot');
+  src:  url('../font/icomoon.eot') format('embedded-opentype'),
+  url('../font/icomoon.ttf') format('truetype'),
+  url('../font/icomoon.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.icon-sort:before {
+  content: "\e917";
+}
+.icon-feature3:before {
+  content: "\e900";
+}
+.icon-feature2:before {
+  content: "\e901";
+}
+.icon-Snake-Plant:before {
+  content: "\e902";
+}
+.icon-Logo:before {
+  content: "\e903";
+}
+.icon-footer2:before {
+  content: "\e904";
+}
+.icon-footer1:before {
+  content: "\e905";
+}
+.icon-twitter:before {
+  content: "\e906";
+}
+.icon-social2:before {
+  content: "\e907";
+}
+.icon-social3:before {
+  content: "\e908";
+}
+.icon-arrow-right:before {
+  content: "\e909";
+}
+.icon-calender:before {
+  content: "\e90a";
+}
+.icon-Bamboo:before {
+  content: "\e90b";
+}
+.icon-feature4:before {
+  content: "\e90c";
+}
+.icon-Plant .path1:before {
+  content: "\e90d";
+}
+.icon-Plant .path2:before {
+  content: "\e90e";
+  margin-left: -1.1318359375em;
+}
+.icon-feature1:before {
+  content: "\e90f";
+}
+.icon-heart-outline:before {
+  content: "\e910";
+}
+.icon-heart-filled:before {
+  content: "\e911";
+}
+.icon-outdoor-palants:before {
+  content: "\e912";
+}
+.icon-indoor-plants:before {
+  content: "\e913";
+}
+.icon-pots-plants:before {
+  content: "\e914";
+}
+.icon-play:before {
+  content: "\e915";
+}
+.icon-globel:before {
+  content: "\e916";
+}
